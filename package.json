@@ -7,8 +7,8 @@
     "apps/*"
   ],
   "scripts": {
-    "build": "npm --workspace=@kanal/web run build",
-    "start": "npm --workspace=@kanal/web run start"
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "next": "^15.2.0",
