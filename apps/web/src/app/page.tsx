@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation';
+import { notFound } from 'next/navigation';
 
-export default function RootPage() {
-  redirect('/uz');
+export default function HomePage() {
+  notFound();
 }
